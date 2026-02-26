@@ -1,0 +1,11 @@
+generate_song
+check_song_status
+play_song
+play_bgm
+dance
+stop_dance
+play_emotion
+stop_emotion
+do_nothing
+head_tracking
+move_head
